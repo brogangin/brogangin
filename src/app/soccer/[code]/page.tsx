@@ -9,9 +9,10 @@ export const metadata: Metadata = {
   title: "Soccer",
 };
 
-const Page = async ({ params }: { params: { code: string } }) => {
+const Page = async ({ params }: { params: Promise<{ code: string }> }) => {
+  const { code } = await params;
   const league = Leagues.filter((league) => {
-    return league.code == params.code;
+    return league.code == code;
   })[0];
 
   return (
@@ -26,7 +27,7 @@ const Page = async ({ params }: { params: { code: string } }) => {
           {"  "}/{"  "}
           <p className="text-4xl inline">{league?.name.toString()}</p>
         </div>
-        <SectionList code={params.code} />
+        <SectionList code={code} />
       </div>
     </div>
   );
