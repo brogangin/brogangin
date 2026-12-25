@@ -27,7 +27,7 @@ const EmailSection = () => {
                     <Link href="//github.com/brogangin" target="_blank">
                         <Image src={GithubIcon} alt="Github Icon" className="w-10 h-10" />
                     </Link>
-                    <Link href="//linkedin.com" target="_blank">
+                    <Link href="//linkedin.com/in/bima-maulana-hariady/" target="_blank">
                         <Image src={LinkedinIcon} alt="Linkedin Icon" className="w-10 h-10" />
                     </Link>
                     <Link href="//instagram.com/bimaulanah" target="_blank">

@@ -22,9 +22,11 @@ const HeroSection = () => {
                         <br></br>
                         <TypeAnimation
                             sequence={[
-                                "Bima Hariady",
+                                "Bima M. Hariady",
                                 1500,
                                 "Web Developer",
+                                1500,
+                                "Data Enthusiast",
                                 1500,
                                 "Mobile Developer",
                                 1500,
@@ -48,7 +50,8 @@ const HeroSection = () => {
                             Hire Me
                         </Link>
                         <Link
-                            href="/"
+                            href="/pdf/CV-Bima-Maulana-Hariady.pdf"
+                            target="_blank"
                             className="px-1 inline-block py-1 w-full sm:w-fit rounded-full bg-gradient-to-br from-primary-500 to-secondary-500 hover:bg-slate-800 text-white mt-3"
                         >
                             <span className="block bg-[#121212] hover:bg-slate-800 rounded-full px-5 py-2">
